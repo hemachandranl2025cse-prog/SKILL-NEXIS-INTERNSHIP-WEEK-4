@@ -6,7 +6,7 @@ public class StudentManagement {
 
     static final String URL = "jdbc:mysql://localhost:3306/student_management";
     static final String USER = "root";
-    static final String PASSWORD = "root";
+    static final String PASSWORD = "YOUR-SQL-PASSWORD";
 
     static Scanner sc = new Scanner(System.in);
 
